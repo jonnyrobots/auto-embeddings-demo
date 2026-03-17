@@ -1,0 +1,42 @@
+Sales Call Transcript #482
+Product: ProjectPulse
+Duration: 28 minutes
+Date: 2026-02-25
+
+==================================================
+
+Sales Rep: Good morning! Thanks for taking the time to speak with me today. How are you doing?
+Prospect: I'm doing well, thanks for asking.
+
+Sales Rep: Great! So I know we have about 30 minutes together. I'd love to learn about your needs and show you how ProjectPulse can help.
+Prospect: Sounds good. I've been researching solutions in this space.
+
+Prospect: We're currently facing some challenges with team collaboration across remote offices.
+Sales Rep: I completely understand. That's actually a common issue we help solve. Can you tell me more about your current setup?
+Prospect: Sure. We have about 474 users and we're growing quickly.
+
+Sales Rep: Perfect. ProjectPulse is specifically designed for growing companies like yours. Let me tell you about our key features.
+Prospect: I'm particularly interested in team collaboration across remote offices.
+Sales Rep: Absolutely, that's one of our strongest areas. Let me show you.
+
+Sales Rep: I want to highlight this reporting feature. It gives you real-time insights.
+Prospect: That could be really useful for our monthly reviews.
+Sales Rep: Absolutely. Many clients use it exactly that way.
+Sales Rep: I want to highlight this reporting feature. It gives you real-time insights.
+Prospect: That could be really useful for our monthly reviews.
+Sales Rep: Absolutely. Many clients use it exactly that way.
+
+Prospect: This looks promising. What does pricing look like?
+Sales Rep: For a company your size, we typically see investments between $6K and $118K annually, depending on the features you need.
+
+Prospect: Can you tell me more about the implementation process?
+Sales Rep: Absolutely. Most clients are fully up and running within 8 weeks. We provide dedicated support throughout.
+Prospect: That's reasonable. And what about training for our team?
+Sales Rep: We include comprehensive training as part of the package. Both live sessions and on-demand resources.
+
+Sales Rep: Based on everything we've discussed, I think ProjectPulse would be a great fit. What do you think?
+Prospect: I agree, this could work well for us. What are the next steps?
+Sales Rep: Excellent! I'll send over a detailed proposal and we can schedule a follow-up to review it.
+
+Sales Rep: Thanks so much for your time today. I'll be in touch soon!
+Prospect: Thank you, talk to you later.

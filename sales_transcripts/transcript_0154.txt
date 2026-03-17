@@ -1,0 +1,45 @@
+Sales Call Transcript #154
+Product: AutoScale Infrastructure
+Duration: 35 minutes
+Date: 2026-03-12
+
+==================================================
+
+Sales Rep: Hello! Thanks for scheduling this time with us. How are things on your end?
+Prospect: I'm doing well, thanks for asking.
+
+Sales Rep: Great! So I know we have about 30 minutes together. I'd love to learn about your needs and show you how AutoScale Infrastructure can help.
+Prospect: Sounds good. I've been researching solutions in this space.
+
+Prospect: We're looking to improve data security and compliance. What can you tell me about your product?
+Sales Rep: Great question! Let me walk you through how we address that specific issue.
+Prospect: Sure. We have about 89 users and we're growing quickly.
+
+Sales Rep: Perfect. AutoScale Infrastructure is specifically designed for growing companies like yours. Let me tell you about our key features.
+Prospect: I'm particularly interested in data security and compliance.
+Sales Rep: Absolutely, that's one of our strongest areas. Let me show you.
+
+Sales Rep: One of our most powerful features is right here. This allows you to automate what currently takes hours.
+Prospect: Interesting. How does that work exactly?
+Sales Rep: Great question. It uses intelligent workflows that...
+Sales Rep: I want to highlight this reporting feature. It gives you real-time insights.
+Prospect: That could be really useful for our monthly reviews.
+Sales Rep: Absolutely. Many clients use it exactly that way.
+Sales Rep: Let me share my screen and show you the dashboard. As you can see here, this is the main interface.
+Prospect: Okay, that looks pretty intuitive.
+Sales Rep: Yes, we designed it with user experience in mind. Now, if I click here...
+
+Prospect: This looks promising. What does pricing look like?
+Sales Rep: For a company your size, we typically see investments between $35K and $105K annually, depending on the features you need.
+
+Prospect: Can you tell me more about the implementation process?
+Sales Rep: Absolutely. Most clients are fully up and running within 5 weeks. We provide dedicated support throughout.
+Prospect: That's reasonable. And what about training for our team?
+Sales Rep: We include comprehensive training as part of the package. Both live sessions and on-demand resources.
+
+Sales Rep: So, would you like to move forward with a trial period?
+Prospect: Yes, I think that would be a good way to test it out.
+Sales Rep: Perfect! I'll get that set up for you today and send over the access details.
+
+Sales Rep: Thanks so much for your time today. I'll be in touch soon!
+Prospect: Thank you, talk to you later.

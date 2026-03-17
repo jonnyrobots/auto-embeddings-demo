@@ -1,0 +1,45 @@
+Sales Call Transcript #259
+Product: TeamFlow Workspace
+Duration: 28 minutes
+Date: 2026-02-22
+
+==================================================
+
+Sales Rep: Good morning! Thanks for taking the time to speak with me today. How are you doing?
+Prospect: I'm doing well, thanks for asking.
+
+Sales Rep: Great! So I know we have about 30 minutes together. I'd love to learn about your needs and show you how TeamFlow Workspace can help.
+Prospect: Sounds good. I've been researching solutions in this space.
+
+Prospect: We're currently facing some challenges with data security and compliance.
+Sales Rep: I completely understand. That's actually a common issue we help solve. Can you tell me more about your current setup?
+Prospect: Sure. We have about 412 users and we're growing quickly.
+
+Sales Rep: Perfect. TeamFlow Workspace is specifically designed for growing companies like yours. Let me tell you about our key features.
+Prospect: I'm particularly interested in data security and compliance.
+Sales Rep: Absolutely, that's one of our strongest areas. Let me show you.
+
+Sales Rep: One of our most powerful features is right here. This allows you to automate what currently takes hours.
+Prospect: Interesting. How does that work exactly?
+Sales Rep: Great question. It uses intelligent workflows that...
+Sales Rep: One of our most powerful features is right here. This allows you to automate what currently takes hours.
+Prospect: Interesting. How does that work exactly?
+Sales Rep: Great question. It uses intelligent workflows that...
+
+Prospect: This looks promising. What does pricing look like?
+Sales Rep: For a company your size, we typically see investments between $20K and $135K annually, depending on the features you need.
+
+Prospect: This looks good, but I'm concerned about the pricing. It seems higher than what we budgeted.
+Sales Rep: I understand budget is always a consideration. Let me ask - what's the cost of not solving this problem?
+
+Prospect: Can you tell me more about the implementation process?
+Sales Rep: Absolutely. Most clients are fully up and running within 3 weeks. We provide dedicated support throughout.
+Prospect: That's reasonable. And what about training for our team?
+Sales Rep: We include comprehensive training as part of the package. Both live sessions and on-demand resources.
+
+Sales Rep: Based on everything we've discussed, I think TeamFlow Workspace would be a great fit. What do you think?
+Prospect: I agree, this could work well for us. What are the next steps?
+Sales Rep: Excellent! I'll send over a detailed proposal and we can schedule a follow-up to review it.
+
+Sales Rep: Thanks so much for your time today. I'll be in touch soon!
+Prospect: Thank you, talk to you later.

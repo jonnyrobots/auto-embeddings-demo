@@ -1,0 +1,42 @@
+Sales Call Transcript #352
+Product: AutoScale Infrastructure
+Duration: 30 minutes
+Date: 2026-03-17
+
+==================================================
+
+Sales Rep: Hello! Thanks for scheduling this time with us. How are things on your end?
+Prospect: I'm doing well, thanks for asking.
+
+Sales Rep: Great! So I know we have about 30 minutes together. I'd love to learn about your needs and show you how AutoScale Infrastructure can help.
+Prospect: Sounds good. I've been researching solutions in this space.
+
+Prospect: We're currently facing some challenges with visibility into project progress.
+Sales Rep: I completely understand. That's actually a common issue we help solve. Can you tell me more about your current setup?
+Prospect: Sure. We have about 498 users and we're growing quickly.
+
+Sales Rep: Perfect. AutoScale Infrastructure is specifically designed for growing companies like yours. Let me tell you about our key features.
+Prospect: I'm particularly interested in visibility into project progress.
+Sales Rep: Absolutely, that's one of our strongest areas. Let me show you.
+
+Sales Rep: One of our most powerful features is right here. This allows you to automate what currently takes hours.
+Prospect: Interesting. How does that work exactly?
+Sales Rep: Great question. It uses intelligent workflows that...
+Sales Rep: One of our most powerful features is right here. This allows you to automate what currently takes hours.
+Prospect: Interesting. How does that work exactly?
+Sales Rep: Great question. It uses intelligent workflows that...
+
+Prospect: This looks promising. What does pricing look like?
+Sales Rep: For a company your size, we typically see investments between $42K and $69K annually, depending on the features you need.
+
+Prospect: Can you tell me more about the implementation process?
+Sales Rep: Absolutely. Most clients are fully up and running within 7 weeks. We provide dedicated support throughout.
+Prospect: That's reasonable. And what about training for our team?
+Sales Rep: We include comprehensive training as part of the package. Both live sessions and on-demand resources.
+
+Sales Rep: Are there any other questions I can answer for you today?
+Prospect: No, I think you've covered everything. I need to think it over.
+Sales Rep: Absolutely. I'll follow up with you next week to see where your thinking is at.
+
+Sales Rep: Thanks so much for your time today. I'll be in touch soon!
+Prospect: Thank you, talk to you later.

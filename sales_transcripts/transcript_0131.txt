@@ -1,0 +1,48 @@
+Sales Call Transcript #131
+Product: DataVault Enterprise
+Duration: 34 minutes
+Date: 2026-01-27
+
+==================================================
+
+Sales Rep: Hi there! I really appreciate you joining this call. How's your day going so far?
+Prospect: I'm doing well, thanks for asking.
+
+Sales Rep: Great! So I know we have about 30 minutes together. I'd love to learn about your needs and show you how DataVault Enterprise can help.
+Prospect: Sounds good. I've been researching solutions in this space.
+
+Prospect: Our main concern is deployment automation. It's been causing some friction.
+Sales Rep: That makes sense. Many of our clients had similar concerns before switching to our solution.
+Prospect: Sure. We have about 375 users and we're growing quickly.
+
+Sales Rep: Perfect. DataVault Enterprise is specifically designed for growing companies like yours. Let me tell you about our key features.
+Prospect: I'm particularly interested in deployment automation.
+Sales Rep: Absolutely, that's one of our strongest areas. Let me show you.
+
+Sales Rep: One of our most powerful features is right here. This allows you to automate what currently takes hours.
+Prospect: Interesting. How does that work exactly?
+Sales Rep: Great question. It uses intelligent workflows that...
+Sales Rep: I want to highlight this reporting feature. It gives you real-time insights.
+Prospect: That could be really useful for our monthly reviews.
+Sales Rep: Absolutely. Many clients use it exactly that way.
+Sales Rep: One of our most powerful features is right here. This allows you to automate what currently takes hours.
+Prospect: Interesting. How does that work exactly?
+Sales Rep: Great question. It uses intelligent workflows that...
+
+Prospect: This looks promising. What does pricing look like?
+Sales Rep: For a company your size, we typically see investments between $35K and $61K annually, depending on the features you need.
+
+Prospect: The implementation timeline seems lengthy. We need something faster.
+Sales Rep: I appreciate that urgency. Let me explain our rapid deployment option...
+
+Prospect: Can you tell me more about the implementation process?
+Sales Rep: Absolutely. Most clients are fully up and running within 2 weeks. We provide dedicated support throughout.
+Prospect: That's reasonable. And what about training for our team?
+Sales Rep: We include comprehensive training as part of the package. Both live sessions and on-demand resources.
+
+Sales Rep: Are there any other questions I can answer for you today?
+Prospect: No, I think you've covered everything. I need to think it over.
+Sales Rep: Absolutely. I'll follow up with you next week to see where your thinking is at.
+
+Sales Rep: Thanks so much for your time today. I'll be in touch soon!
+Prospect: Thank you, talk to you later.
